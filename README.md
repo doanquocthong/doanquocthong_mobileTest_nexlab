@@ -66,4 +66,11 @@
         - Same domain/data separation applies.
 - **Advantage:** Combining them keeps UI logic thin and business logic reusable and well-tested.
 
+## Account to login
+- Email: email1
+- Password: 123456
+## Picture product
+
+<img src="img.png" alt="img" width="200" style="margin-bottom:8px;"> <img src="img_1.png" alt="img_1" width="200">
+
 
